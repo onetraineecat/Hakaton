@@ -1,0 +1,24 @@
+Have you ever wanted to make your videos accessible to a global audience? What if you could translate any video to any language in just minutes?
+
+Traditional video translation is slow, expensive, and requires manual work. But what if artificial intelligence could do all of this for you automatically?
+
+Introducing Video Translation Tool - a powerful application that uses cutting-edge AI to translate videos to over 100 different languages.
+
+Here's how it works. First, the tool extracts the audio from your video. Then, using OpenAI's Whisper AI, it transcribes the speech into text. Next, it translates that text to your chosen language using Google Translate. Finally, it generates a natural-sounding voice in the target language using Microsoft Edge TTS, and combines it with your original video.
+
+The best part? It's incredibly easy to use. The web interface lets you upload any video file - MP4, MOV, AVI, or any other common format. You simply select your target language from a dropdown menu with over 100 options, including Spanish, French, German, Japanese, Chinese, Arabic, and many more.
+
+Then, with one click, the magic happens. You can watch in real-time as the AI processes your video through six steps: extracting audio, transcribing speech, translating text, generating voice, creating the video, and finalizing.
+
+The entire process typically takes just a few minutes, depending on your video length. And you can preview the transcription and translation before downloading your finished video.
+
+This tool is perfect for content creators who want to reach international audiences, educators creating multilingual courses, businesses making presentations for global clients, or anyone who wants to break down language barriers with their video content.
+
+The tool is completely free and open source. It supports over 100 languages with natural-sounding voices, provides real-time progress tracking, and lets you download your translated videos with one click.
+
+Whether you're a YouTuber expanding your reach, a teacher making courses accessible worldwide, or a business professional communicating across borders, Video Translation Tool makes it simple.
+
+To get started, simply install the dependencies, run the Streamlit web application, load the AI model, and start translating. The installation takes just minutes, and you'll be creating multilingual videos right away.
+
+Make your content accessible worldwide. Translate videos. Reach global audiences. Try Video Translation Tool today.
+
